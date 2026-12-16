@@ -28,7 +28,7 @@ I build and test software that has to work where people use it. Six years deploy
 
 | Bespoke problem | Repeatable artifact | Adoption |
 |---|---|---|
-| Loom exposes no public API; the team wanted action plans from meeting transcripts | Reverse-engineered the transcript endpoints → schema-validated LLM pipeline → **[loomDaddy](https://github.com/fontezbrooks/loomDaddy)** plugin (87 tests) + a private team marketplace | 5 teammates, one-command install; concept → release in 2 days |
+| Loom exposes no public API; the team wanted action plans from meeting transcripts | Reverse-engineered the transcript endpoints → schema-validated LLM pipeline → **[loomDaddy](https://github.com/fontezbrooks/loomDaddy)** plugin + a private team marketplace | 5 teammates, one-command install; concept → release in 2 days |
 | Prompt changes judged anecdotally, days per cycle | Calibrated LLM-as-judge harness + pre-registered A/B loop → **[public writeup](https://github.com/fontezbrooks/llm-as-judge-calibration)** | Acceptance 0.9% → 6.2% in 3 weeks; method published |
 | Every QA engineer re-deriving an AI-assisted test workflow | **[ai-assisted-qa-kit](https://github.com/fontezbrooks/ai-assisted-qa-kit)** (CLAUDE.md, rules, prompt library, MCP config for Playwright/Cypress) + **[playwright-e2e-starter-kit](https://github.com/fontezbrooks/playwright-e2e-starter-kit)** | Released July 2026 |
 
@@ -37,7 +37,7 @@ I build and test software that has to work where people use it. Six years deploy
 ## Highlighted Projects
 
 ### Meeting-Intelligence Agent + Team Plugin Marketplace — [loomDaddy](https://github.com/fontezbrooks/loomDaddy)
-Loom has no public API, so I reverse-engineered its transcript endpoints behind an authenticated session and built a pipeline that runs schema-validated LLM analysis on meeting transcripts and publishes action plans to Notion and Google Drive. Then made it repeatable: packaged as a plugin (87 tests), stood up a private team marketplace, onboarded 5 teammates via one command. Concept to team-installable release in two days.
+Loom has no public API, so I reverse-engineered its transcript endpoints behind an authenticated session and built a pipeline that runs schema-validated LLM analysis on meeting transcripts and publishes action plans to Notion and Google Drive. Then made it repeatable: packaged as a plugin, stood up a private team marketplace, onboarded 5 teammates via one command. Concept to team-installable release in two days.
 
 ### Calibrated LLM-as-Judge + Analytics — [writeup](https://github.com/fontezbrooks/llm-as-judge-calibration)
 Designed an evaluation harness calibrated against human-labeled ground truth (Cohen's κ 0.20 → 0.37, false approvals 50% → 33%, recall held at 0.80) with hallucination and grounding guardrails, plus the analytics dashboard and automated reporting stakeholders use to judge program health. The improvement loop it powers raised acceptance from 0.9% to 6.2% in three weeks.
@@ -90,7 +90,7 @@ One documented cycle: κ 0.20 → 0.37, false approvals 50% → 33%, recall held
 
 ## Deployed at
 
-Five years of regular customer-site work on an enterprise video-wall platform for mission-critical control rooms.
+Six years of regular customer-site work on an enterprise video-wall platform for mission-critical control rooms.
 
 - Set up networking, troubleshot the deployed solution, and integrated with client systems alongside customer engineering staff.
 - Deployed the HA failover cluster on-site, including at Facebook's Menlo Park campus.
