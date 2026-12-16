@@ -53,7 +53,7 @@ My one-person studio: apps, automation and test tools I build and ship myself. C
 
 | Project | What it is | Proof |
 |---|---|---|
-| [parkDaddy](https://github.com/fontezbrooks/parkDaddy) | iOS guest-parking app: one-tap renewal through a parking vendor's undocumented hosted checkout, expiry push notifications | [App Store](https://apps.apple.com/us/app/parkdaddy/id6761696222) |
+| [parkDaddy](https://github.com/fontezbrooks/parkDaddy) | iOS guest-parking app: one-tap renewal through a parking vendor's undocumented hosted checkout, with expiry reminders | [App Store](https://apps.apple.com/us/app/parkdaddy/id6761696222) |
 | [loomDaddy](https://github.com/fontezbrooks/loomDaddy) | Meeting-intelligence agent: Loom transcripts to schema-validated LLM analysis to action plans in Notion; Claude Code plugin with 10 Agent Skills | 5 teammates onboarded; MIT license |
 | [cookDaddy](https://github.com/fontezbrooks/cookDaddy) | Couples meal-decision app (Expo, Supabase, Clerk), built with agent-orchestrated TDD; pre-release | 560+ tests, over 96% line coverage, 90% CI gate |
 | [docudaddy](https://github.com/fontezbrooks/docudaddy) | Desktop app (Tauri, Rust, React) that records screen walkthroughs and writes step-by-step guides | Prototype, public source |
