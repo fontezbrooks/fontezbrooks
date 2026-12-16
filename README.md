@@ -17,10 +17,10 @@
 
 I build and test software that has to work where people use it. Six years deploying an enterprise video platform at customer sites; now an SDET building test infrastructure and shipping AI systems (evaluation, RAG, agent pipelines) to non-technical stakeholders. appDaddy Studios is my one-person studio: the apps and tools I build on my own time, plus apps for two paying startup-scale clients. Three apps are live on the App Store.
 
-- **Deployment:** zero-license-cost failover cluster, on-site.
-- **Testing:** 2+ person-days saved per regression.
-- **Repeatable:** meeting agent, 5 teammates onboarded.
-- **AI:** LLM judge calibrated, κ 0.20→0.37.
+- **Deployment:** built a Windows failover cluster with no license cost and deployed it on customer premises.
+- **Testing:** owned end-to-end tests for a mission-critical control-room platform; led the Cypress to Playwright migration (87 specs, 2+ person-days saved per regression).
+- **Repeatable:** packaged a meeting agent as a plugin that 5 teammates installed with one command.
+- **AI:** calibrated an LLM judge against human reviewers (κ 0.20 to 0.37, false approvals 50% to 33%).
 
 ---
 
