@@ -15,12 +15,12 @@
 
 ## About
 
-Engineer, 8 years, who deploys to where the problem is: customer sites, ambiguous stakeholder asks, undocumented APIs. Five years regularly on-site for an enterprise video-wall product; eight years turning verified product behavior into engineering fixes. Now shipping AI systems (evaluation, RAG, agent pipelines) to non-technical stakeholders.
+I build and test software that has to work where people use it. Six years deploying an enterprise video platform at customer sites; now an SDET building test infrastructure and shipping AI systems (evaluation, RAG, agent pipelines) to non-technical stakeholders. appDaddy Studios is my one-person studio: the apps and tools I build on my own time, plus apps for two paying startup-scale clients. Three apps are live on the App Store.
 
-- **On-site deployment & HA** — networking, integration, and troubleshooting at enterprise customer sites; built a zero-license-cost Windows failover cluster (WSFC + custom cluster resource + iSCSI + MongoDB) and deployed it on customer premises.
-- **Verification → engineering feedback** — 2,110 commits over 5 years owning E2E for a mission-critical control-room platform; led the Cypress→Playwright migration (87 specs, 2+ person-days per regression saved); built an E2E harness with protocol mocks and per-MR preview environments (~30 min saved per PR).
-- **Bespoke → repeatable** — meeting-intelligence agent packaged into a private plugin marketplace (5 teammates, one command); LLM-judge method published as a writeup; QA workflow released as the AI-Assisted QA Kit.
-- **AI systems** — calibrated LLM-as-judge (κ 0.20→0.37, false approvals 50%→33%, recall held at 0.80); on-prem RAG assistant over structured data; agent-orchestrated TDD (cookDaddy: 563 tests, 97.7% coverage). Side studio: [AppDaddyStudios](https://www.appdaddystudios.com/) — parkDaddy is live on the iOS App Store.
+- **Deployment:** built a Windows failover cluster with no license cost and deployed it on customer premises.
+- **Testing:** owned end-to-end tests for a mission-critical control-room platform; led the Cypress to Playwright migration (87 specs, 2+ person-days saved per regression).
+- **Repeatable:** packaged a meeting agent as a plugin that 5 teammates installed with one command.
+- **AI:** calibrated an LLM judge against human reviewers (κ 0.20 to 0.37, false approvals 50% to 33%).
 
 ---
 
@@ -28,7 +28,7 @@ Engineer, 8 years, who deploys to where the problem is: customer sites, ambiguou
 
 | Bespoke problem | Repeatable artifact | Adoption |
 |---|---|---|
-| Loom exposes no public API; the team wanted action plans from meeting transcripts | Reverse-engineered the transcript endpoints → schema-validated LLM pipeline → **[loomDaddy](https://github.com/fontezbrooks/loomDaddy)** plugin (87 tests) + a private team marketplace | 5 teammates, one-command install; concept → release in 2 days |
+| Loom exposes no public API; the team wanted action plans from meeting transcripts | Reverse-engineered the transcript endpoints → schema-validated LLM pipeline → **[loomDaddy](https://github.com/fontezbrooks/loomDaddy)** plugin + a private team marketplace | 5 teammates, one-command install; concept → release in 2 days |
 | Prompt changes judged anecdotally, days per cycle | Calibrated LLM-as-judge harness + pre-registered A/B loop → **[public writeup](https://github.com/fontezbrooks/llm-as-judge-calibration)** | Acceptance 0.9% → 6.2% in 3 weeks; method published |
 | Every QA engineer re-deriving an AI-assisted test workflow | **[ai-assisted-qa-kit](https://github.com/fontezbrooks/ai-assisted-qa-kit)** (CLAUDE.md, rules, prompt library, MCP config for Playwright/Cypress) + **[playwright-e2e-starter-kit](https://github.com/fontezbrooks/playwright-e2e-starter-kit)** | Released July 2026 |
 
@@ -37,13 +37,29 @@ Engineer, 8 years, who deploys to where the problem is: customer sites, ambiguou
 ## Highlighted Projects
 
 ### Meeting-Intelligence Agent + Team Plugin Marketplace — [loomDaddy](https://github.com/fontezbrooks/loomDaddy)
-Loom has no public API, so I reverse-engineered its transcript endpoints behind an authenticated session and built a pipeline that runs schema-validated LLM analysis on meeting transcripts and publishes action plans to Notion and Google Drive. Then made it repeatable: packaged as a plugin (87 tests), stood up a private team marketplace, onboarded 5 teammates via one command. Concept to team-installable release in two days.
+Loom has no public API, so I reverse-engineered its transcript endpoints behind an authenticated session and built a pipeline that runs schema-validated LLM analysis on meeting transcripts and publishes action plans to Notion and Google Drive. Then made it repeatable: packaged as a plugin, stood up a private team marketplace, onboarded 5 teammates via one command. Concept to team-installable release in two days.
 
 ### Calibrated LLM-as-Judge + Analytics — [writeup](https://github.com/fontezbrooks/llm-as-judge-calibration)
 Designed an evaluation harness calibrated against human-labeled ground truth (Cohen's κ 0.20 → 0.37, false approvals 50% → 33%, recall held at 0.80) with hallucination and grounding guardrails, plus the analytics dashboard and automated reporting stakeholders use to judge program health. The improvement loop it powers raised acceptance from 0.9% to 6.2% in three weeks.
 
 ### Retrieval-Augmented "Ask Anything" Assistant
 Built and shipped an assistant that lets non-engineer business users ask plain-language questions against structured company data (structured-first, retrieval-second routing; DuckDB, embeddings with Chroma, local LLM serving), deployed on-premise so sensitive data never leaves the environment. Owned it from ambiguous request to a leadership-demo bar; validated by 54 automated tests. *Internal — no public code.*
+
+---
+
+## appDaddy Studios
+
+My one-person studio: apps, automation and test tools I build and ship myself. Client apps belong to their owners; I link their store pages.
+
+| Project | What it is | Proof |
+|---|---|---|
+| [parkDaddy](https://github.com/fontezbrooks/parkDaddy) | iOS guest-parking app: one-tap renewal through a parking vendor's undocumented hosted checkout, with expiry reminders | [App Store](https://apps.apple.com/us/app/parkdaddy/id6761696222) |
+| [loomDaddy](https://github.com/fontezbrooks/loomDaddy) | Meeting-intelligence agent: Loom transcripts to schema-validated LLM analysis to action plans in Notion; Claude Code plugin with 10 Agent Skills | 5 teammates onboarded; MIT license |
+| [cookDaddy](https://github.com/fontezbrooks/cookDaddy) | Couples meal-decision app (Expo, Supabase, Clerk), built with agent-orchestrated TDD; pre-release | 560+ tests, over 96% line coverage, 90% CI gate |
+| [docudaddy](https://github.com/fontezbrooks/docudaddy) | Desktop app (Tauri, Rust, React) that records screen walkthroughs and writes step-by-step guides | Prototype, public source |
+| [QA kits](https://github.com/fontezbrooks/ai-assisted-qa-kit) | AI-Assisted QA Kit and a [Playwright starter kit](https://github.com/fontezbrooks/playwright-e2e-starter-kit) | Both public; starter kit passes its CI run |
+| The Southern Shmooze (client) | Registry app for vetted Metro Atlanta service businesses (Expo, Supabase, PostHog), 60+ merged pull requests | [App Store](https://apps.apple.com/us/app/the-southern-shmooze/id6784800353) |
+| Gulch (client) | Curated Atlanta art-events app for GULCH Magazine | [App Store](https://apps.apple.com/us/app/gulch-atlanta-art-events/id6785846203) |
 
 ---
 
@@ -74,7 +90,7 @@ One documented cycle: κ 0.20 → 0.37, false approvals 50% → 33%, recall held
 
 ## Deployed at
 
-Five years of regular customer-site work on an enterprise video-wall platform for mission-critical control rooms.
+Six years of regular customer-site work on an enterprise video-wall platform for mission-critical control rooms.
 
 - Set up networking, troubleshot the deployed solution, and integrated with client systems alongside customer engineering staff.
 - Deployed the HA failover cluster on-site, including at Facebook's Menlo Park campus.
