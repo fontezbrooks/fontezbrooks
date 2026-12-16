@@ -15,12 +15,12 @@
 
 ## About
 
-Engineer, 8 years, who deploys to where the problem is: customer sites, ambiguous stakeholder asks, undocumented APIs. Five years regularly on-site for an enterprise video-wall product; eight years turning verified product behavior into engineering fixes. Now shipping AI systems (evaluation, RAG, agent pipelines) to non-technical stakeholders.
+I build and test software that has to work where people use it. Six years deploying an enterprise video platform at customer sites; now an SDET building test infrastructure and shipping AI systems (evaluation, RAG, agent pipelines) to non-technical stakeholders. appDaddy Studios is my one-person studio: the apps and tools I build on my own time, plus apps for two paying startup-scale clients. Three apps are live on the App Store.
 
-- **On-site deployment & HA** — networking, integration, and troubleshooting at enterprise customer sites; built a zero-license-cost Windows failover cluster (WSFC + custom cluster resource + iSCSI + MongoDB) and deployed it on customer premises.
-- **Verification → engineering feedback** — 2,110 commits over 5 years owning E2E for a mission-critical control-room platform; led the Cypress→Playwright migration (87 specs, 2+ person-days per regression saved); built an E2E harness with protocol mocks and per-MR preview environments (~30 min saved per PR).
-- **Bespoke → repeatable** — meeting-intelligence agent packaged into a private plugin marketplace (5 teammates, one command); LLM-judge method published as a writeup; QA workflow released as the AI-Assisted QA Kit.
-- **AI systems** — calibrated LLM-as-judge (κ 0.20→0.37, false approvals 50%→33%, recall held at 0.80); on-prem RAG assistant over structured data; agent-orchestrated TDD (cookDaddy: 563 tests, 97.7% coverage). Side studio: [AppDaddyStudios](https://www.appdaddystudios.com/) — parkDaddy is live on the iOS App Store.
+- **Deployment:** zero-license-cost failover cluster, on-site.
+- **Testing:** 2+ person-days saved per regression.
+- **Repeatable:** meeting agent, 5 teammates onboarded.
+- **AI:** LLM judge calibrated, κ 0.20→0.37.
 
 ---
 
