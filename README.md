@@ -10,12 +10,12 @@
 
 </div>
 
-I'm an engineer who builds test infrastructure and ships AI systems (evaluation, RAG, agent pipelines) to non-technical stakeholders. appDaddy Studios is my one-person studio, with three apps live on the App Store.
+I'm an engineer who builds. I've built test infrastructure and shipped AI systems (evaluation, RAG, agent pipelines) to non-technical stakeholders. appDaddy Studios is my one-person studio, with three apps live on the App Store.
 
 ## Selected work
 
 - **[loomDaddy](https://github.com/fontezbrooks/loomDaddy)**: Loom transcripts to schema-validated LLM action plans, packaged as a plugin. 5 teammates installed it with one command.
-- **[LLM-as-judge calibration](https://github.com/fontezbrooks/llm-as-judge-calibration)**: judge calibrated against human reviewers, κ 0.20 to 0.37. Acceptance rose from 0.9% to 6.2% in three weeks.
+- **[LLM-as-judge calibration](https://github.com/fontezbrooks/llm-as-judge-calibration)**: judge calibrated against human reviewers, κ 0.20 to 0.37. LLM generation acceptance rose from 0.9% to 6.2% in three weeks.
 - **"Ask Anything" assistant**: on-premise RAG over company data for non-engineers, 54 automated tests. Internal.
 - **[parkDaddy](https://github.com/fontezbrooks/parkDaddy)**: one-tap guest-parking renewal with expiry reminders. [App Store](https://apps.apple.com/us/app/parkdaddy/id6761696222)
 - **Client apps**: [The Southern Shmooze](https://apps.apple.com/us/app/the-southern-shmooze/id6784800353) and [Gulch](https://apps.apple.com/us/app/gulch-atlanta-art-events/id6785846203), both on the App Store.
@@ -23,7 +23,7 @@ I'm an engineer who builds test infrastructure and ships AI systems (evaluation,
 
 ## Experience
 
-- Six years deploying an enterprise video-wall platform at customer sites. Built a zero-license failover cluster and deployed it on-site, including at Facebook's Menlo Park campus. Automated server reprovisioning saved 2–3 hours per server.
+- Seven years deploying an enterprise video-wall platform at customer sites. Built a zero-license failover cluster and deployed it on-site, including at Facebook's Menlo Park campus. Automated server reprovisioning saved 2–3 hours per server.
 - Led the Cypress to Playwright migration for a control-room platform: 87 specs, 2+ person-days saved per regression.
 
 ## Ask me about
