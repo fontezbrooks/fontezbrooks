@@ -15,25 +15,28 @@ jobs:
   cards:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v7
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
 
       # fail_on_error: a failed fetch stops the job, so the last good card stays in place.
+      # core_version: the renderer is installed from npm at run time; pin it like the Action.
       - name: Generate stats card
-        uses: stats-organization/github-readme-stats-action@v2
+        uses: stats-organization/github-readme-stats-action@e867442cca6115477f84d4b8c37dc6f340df6dbe # v2.1.1
         with:
           card: stats
-          options: username=${{ github.repository_owner }}&show_icons=true&theme=dracula&rank_icon=github&border_radius=10&hide=stars&disable_animations=true
+          options: username=${{ github.repository_owner }}&show_icons=true&theme=tokyonight&border_radius=10&hide=stars&disable_animations=true
           path: profile/stats.svg
           token: ${{ secrets.GITHUB_TOKEN }}
+          core_version: "2.3.1"
           fail_on_error: "true"
 
       - name: Generate top languages card
-        uses: stats-organization/github-readme-stats-action@v2
+        uses: stats-organization/github-readme-stats-action@e867442cca6115477f84d4b8c37dc6f340df6dbe # v2.1.1
         with:
           card: top-langs
-          options: username=${{ github.repository_owner }}&layout=compact&theme=dracula&border_radius=10&disable_animations=true
+          options: username=${{ github.repository_owner }}&layout=compact&theme=tokyonight&border_radius=10&disable_animations=true
           path: profile/top-langs.svg
           token: ${{ secrets.GITHUB_TOKEN }}
+          core_version: "2.3.1"
           fail_on_error: "true"
 
       - name: Commit cards
