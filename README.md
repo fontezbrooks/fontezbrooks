@@ -14,9 +14,9 @@ I'm an engineer who builds. I've built test infrastructure and shipped AI system
 
 ## Selected work
 
-- **[loomDaddy](https://github.com/fontezbrooks/loomDaddy)**: Loom transcripts to schema-validated LLM action plans, packaged as a plugin. 5 teammates installed it with one command.
-- **[LLM-as-judge calibration](https://github.com/fontezbrooks/llm-as-judge-calibration)**: judge calibrated against human reviewers, κ 0.20 to 0.37. LLM generation acceptance rose from 0.9% to 6.2% in three weeks.
 - **[QADaddy](https://github.com/fontezbrooks/QADaddy)**: a Chrome DevTools panel and a command line tool that turn a page's recorded API calls and clicks into Playwright tests. Open source, 2,800 automated tests. [npm](https://www.npmjs.com/package/qadaddy)
+- **[agenticDaddy](https://github.com/fontezbrooks/agenticDaddy)**: my agentic framework and harness, a Claude Code plugin that remembers where each session left off, takes work from an idea through a plan to a commit, and stops dangerous commands.
+- **[loomDaddy](https://github.com/fontezbrooks/loomDaddy)**: Loom transcripts to schema-validated LLM action plans, packaged as a plugin. 5 teammates installed it with one command.
 - **[parkDaddy](https://github.com/fontezbrooks/parkDaddy)**: one-tap guest-parking renewal with expiry reminders. [App Store](https://apps.apple.com/us/app/parkdaddy/id6761696222)
 - **Client apps**: [The Southern Shmooze](https://apps.apple.com/us/app/the-southern-shmooze/id6784800353) and [Gulch](https://apps.apple.com/us/app/gulch-atlanta-art-events/id6785846203), both on the App Store.
 - **More**: [cookDaddy](https://github.com/fontezbrooks/cookDaddy) (560+ tests), [DocuDaddy](https://github.com/fontezbrooks/docudaddy), [AI-Assisted QA Kit](https://github.com/fontezbrooks/ai-assisted-qa-kit), [Playwright starter kit](https://github.com/fontezbrooks/playwright-e2e-starter-kit).
