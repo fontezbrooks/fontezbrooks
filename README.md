@@ -99,9 +99,9 @@ I'm an engineer who builds. I've built test infrastructure and shipped AI system
 ## Todoist stats
 
 <!-- TODO-IST:START -->
-🏆 **6,238** Karma Points  
+🏆 **6,302** Karma Points  
 🌸 Completed **48** tasks today  
 🗓 Completed **80** tasks this week  
-✅ Completed **1,027** tasks so far  
-⏳ Longest streak is **12** days
+✅ Completed **1,030** tasks so far  
+⏳ Longest streak is **13** days
 <!-- TODO-IST:END -->
